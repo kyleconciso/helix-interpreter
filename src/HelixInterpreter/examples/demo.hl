@@ -1,0 +1,50 @@
+# -----------------------------
+output <<  "1. Grade checking";
+grade: integer;
+grade := 75;
+if (grade<60)
+    output << "Invalid grade!";
+elif (grade<70)
+    output << "You failed!";
+elif (grade<95)
+    output << "You passed!";
+elif (grade<100)
+    output << "Good job!";
+else
+    output << "Impossible!";
+
+# -----------------------------
+output <<  "\n 2. Fibonacci sequence"
+a: integer;
+b: integer;
+sum: integer;
+a := 0;
+b := 1;
+sum := 0;
+
+for (i:integer := 0; i <= 5; i++)
+    sum := a + b;
+    a := b;
+    b := sum;
+    output << sum;
+
+# -----------------------------
+output <<  "\n 3. Diamond"
+n: integer;
+n := 5;
+for (i: integer := 1; i <= n; i++)
+    output << " " * (n - i) + "A" * (2 * i - 1);
+
+for (i: integer := n - 1; i >= 1; i--)
+    output << " " * (n - i) + "A" * (2 * i - 1);
+
+# -----------------------------
+output << "\n4. Countdown"
+counter: integer;
+counter := 5;
+
+while (counter >= 0)
+    output << "Counting down: " + counter;
+    counter--;
+
+output << "Liftoff!";

@@ -1,0 +1,7 @@
+Identifier           | Type                 | Value                | Scope               
+grade                | INTEGER              | 75                   | 0 (Global)          
+a                    | INTEGER              | 0                    | 0 (Global)          
+b                    | INTEGER              | 1                    | 0 (Global)          
+sum                  | INTEGER              | 0                    | 0 (Global)          
+n                    | INTEGER              | 5                    | 0 (Global)          
+counter              | INTEGER              | 5                    | 0 (Global)          
